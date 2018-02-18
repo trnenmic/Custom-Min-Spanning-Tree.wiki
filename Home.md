@@ -31,3 +31,5 @@ Example 1 input data and the resulting network are depicted in Image 1 a).
 Example 2 input data and the resulting network are depicted in Image 1 b).
 ## Example 3
 ![Input/Output 3](https://i.imgur.com/syLswQF.png)
+
+Example 2 input data and the resulting network are depicted in Image 1 c).
