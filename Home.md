@@ -16,7 +16,7 @@ _Image 1. Schemes of possible connections between graph nodes. Possible connecti
 List of all possible connections between the nodes and the respective connection lengths is given. Calculate the total length of a spanning tree which satisfies all three rules presented in description.
 
 ## Input
-The first line of the input consists of two integers N and M separated by space. Value N is the number of detectors. Value M is the number of possible connections between pairs of detectors. Next, there are M lines, where each line represents one possible connection. The line contains three integers D1, D2, L separated by space, meaning that the length of possible connection between detectors D1 and D2 is equal to L. The detectors are numbered from 1 to N. The possible connections are listed in a random order. It holds N ≤ 30000 and M ≤ 300000. Each length is at most 109.
+The first line of the input consists of two integers N and M separated by space. Value N is the number of nodes. Value M is the number of possible connections between pairs of nodes. Next, there are M lines, where each line represents one possible connection. The line contains three integers D1, D2, L separated by space, meaning that the length of possible connection between nodes D1 and D2 is equal to L. The detectors are numbered from 1 to N. The possible connections are listed in a random order. It holds N ≤ 30000 and M ≤ 300000. Each length is at most 10^9.
 
 ## Output
 The output is one line containing the minimum total length of the required network. The result is not greater than 260.
