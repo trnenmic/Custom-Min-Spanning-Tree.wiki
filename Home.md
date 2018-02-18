@@ -22,67 +22,10 @@ The first line of the input consists of two integers N and M separated by space.
 The output is one line containing the minimum total length of the required network. The result is not greater than 260.
 
 ## Example 1
-### Input
-5 6
-
-1 2 6
-
-2 3 6
-
-5 3 1
-
-5 4 5
-
-1 5 5
-
-4 1 2
-
-### Output
-15
-
+![Input/Output 1](https://i.imgur.com/tdPqcFn.png)
 Example 1 input data and the resulting network are depicted in Image 1 a).
 ## Example 2
-### Input
-5 9
-
-1 2 1
-
-2 4 3
-
-4 3 2
-
-3 1 2
-
-1 4 2
-3 5 2
-1 5 1
-2 5 1
-4 5 3
-### Output
-7
+![Input/Output 2](https://i.imgur.com/t8hXYnJ.png)
 Example 2 input data and the resulting network are depicted in Image 1 b).
 ## Example 3
-### Input
-9 20
-1 2 5
-2 3 1
-3 4 2
-4 5 2
-5 6 1
-6 7 7
-7 8 6
-8 1 6
-9 1 5
-9 2 7
-9 3 3
-9 4 5
-9 5 4
-9 6 7
-9 7 4
-9 8 3
-7 1 4
-1 3 6
-3 5 2
-5 7 3
-### Output
-19
+![Input/Output 3](https://i.imgur.com/syLswQF.png)
