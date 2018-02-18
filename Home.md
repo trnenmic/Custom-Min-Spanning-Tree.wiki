@@ -23,9 +23,11 @@ The output is one line containing the minimum total length of the required netwo
 
 ## Example 1
 ![Input/Output 1](https://i.imgur.com/tdPqcFn.png)
+
 Example 1 input data and the resulting network are depicted in Image 1 a).
 ## Example 2
 ![Input/Output 2](https://i.imgur.com/t8hXYnJ.png)
+
 Example 2 input data and the resulting network are depicted in Image 1 b).
 ## Example 3
 ![Input/Output 3](https://i.imgur.com/syLswQF.png)
