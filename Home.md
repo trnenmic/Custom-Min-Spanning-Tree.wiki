@@ -5,6 +5,6 @@ Considering the theory, the technical advisory board of the observatory has deci
 3. The total length of a network respecting the first and the second rule should be minimized.
 
 The total length of the network is equal to the sum of lengths of all connections in the network.
-![](https://imgur.com/kWlbEW3)
+![Image 1](https://imgur.com/kWlbEW3)
 
 Image 1. Schemes of possible connections between graph nodes. Possible connections are depicted as edges. The connections which may form the desired spanning tree are highlighted in red. The cases a), b), c) correspond to the Examples 1, 2, 3 below. In some cases (e.g. in cases b and c) more than one spanning tree may satisfy the problem demands. However, all such spanning trees share the same total length. The case a) illustrates the importance of rule 3. There exist spanning trees containing edges (1, 5) and (5, 4) which satisfy rule 2 but do not satisfy rule 3 as the total length of any of them is at least 17.
