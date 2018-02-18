@@ -34,4 +34,4 @@ Example 2 input data and the resulting network are depicted in Image 1 b).
 Example 2 input data and the resulting network are depicted in Image 1 c).
 
 ## Solution
-Task is implemented in Java using optimized Union-Find algorithm (explained [here](https://www.cs.princeton.edu/~rs/AlgsDS07/01UnionFind.pdf)). In algorithm there is used a modified version of hashmap implemented by authors Justin Couch, Alex Chaffee and Stephen Colebourne. This hashmap uses only primitive integers and not Java Integer objects, which resulted in improved performance. 
+The task is implemented in Java using optimized Union-Find algorithm (explained [here](https://www.cs.princeton.edu/~rs/AlgsDS07/01UnionFind.pdf)). In algorithm there is used a modified version of HashMap implemented by authors Justin Couch, Alex Chaffee and Stephen Colebourne. This HashMap uses only primitive integers and not Java Integer objects, which resulted in improved performance. 
