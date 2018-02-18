@@ -24,22 +24,35 @@ The output is one line containing the minimum total length of the required netwo
 ## Example 1
 ### Input
 5 6
+
 1 2 6
+
 2 3 6
+
 5 3 1
+
 5 4 5
+
 1 5 5
+
 4 1 2
+
 ### Output
 15
+
 Example 1 input data and the resulting network are depicted in Image 1 a).
 ## Example 2
 ### Input
 5 9
+
 1 2 1
+
 2 4 3
+
 4 3 2
+
 3 1 2
+
 1 4 2
 3 5 2
 1 5 1
